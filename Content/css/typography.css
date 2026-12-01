@@ -1,0 +1,78 @@
+/* Typography styles matching Figma */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-family-heading);
+    color: var(--color-heading-text);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -0.02em;
+}
+
+h1 { font-size: var(--font-4xl); margin-bottom: var(--space-4); }
+h2 { font-size: var(--font-3xl); margin-bottom: var(--space-3); }
+h3 { font-size: var(--font-2xl); margin-bottom: var(--space-3); }
+h4 { font-size: var(--font-xl); margin-bottom: var(--space-2); }
+h5 { font-size: var(--font-lg); margin-bottom: var(--space-2); }
+h6 { font-size: var(--font-base); margin-bottom: var(--space-1); }
+
+p {
+    color: var(--color-body-text);
+    font-size: var(--font-base);
+    line-height: 1.6;
+    margin-bottom: var(--space-3);
+}
+
+.text-muted {
+    color: var(--color-muted-text);
+}
+
+.text-light-muted {
+    color: var(--color-light-muted);
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.text-white {
+    color: var(--color-white);
+}
+
+.text-success {
+    color: var(--color-success);
+}
+
+.text-warning {
+    color: var(--color-warning);
+}
+
+.text-danger {
+    color: var(--color-danger);
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-sm {
+    font-size: var(--font-sm);
+}
+
+.text-xs {
+    font-size: var(--font-xs);
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-semibold {
+    font-weight: 600;
+}
+
+.font-medium {
+    font-weight: 500;
+}

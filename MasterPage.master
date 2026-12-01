@@ -1,0 +1,136 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="MasterPage.master.cs" Inherits="EliteAuctions.MasterPage" %>
+
+<!DOCTYPE html>
+<html lang="en">
+<head runat="server">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><asp:ContentPlaceHolder ID="TitleContent" runat="server">Elite Auctions - Professional Sports Auction Management</asp:ContentPlaceHolder></title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+    <!-- Elite Auctions Core Stylesheets -->
+    <link rel="stylesheet" href="Content/css/variables.css" />
+    <link rel="stylesheet" href="Content/css/reset.css" />
+    <link rel="stylesheet" href="Content/css/typography.css" />
+    <link rel="stylesheet" href="Content/css/layout.css" />
+    <link rel="stylesheet" href="Content/css/buttons.css" />
+    <link rel="stylesheet" href="Content/css/cards.css" />
+    <link rel="stylesheet" href="Content/css/forms.css" />
+    <link rel="stylesheet" href="Content/css/navbar.css" />
+
+    <asp:ContentPlaceHolder ID="HeadContent" runat="server">
+    </asp:ContentPlaceHolder>
+</head>
+<body>
+    <form id="form1" runat="server">
+        <header class="site-header">
+            <div class="container navbar-container">
+                <a href="Default.aspx" class="brand-logo">
+                    <div class="brand-icon">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                    </div>
+                    <div class="brand-text">ELITE<span>AUCTIONS</span></div>
+                </a>
+
+                <button type="button" class="mobile-toggle" id="mobileNavToggle" aria-label="Toggle navigation">
+                    ☰
+                </button>
+
+                <nav class="navbar-links" id="navLinksMenu">
+                    <a href="Default.aspx" class="nav-link" id="navHome" runat="server">Home</a>
+                    <a href="About.aspx" class="nav-link" id="navAbout" runat="server">About</a>
+                    <a href="Dashboard.aspx" class="nav-link" id="navDashboard" runat="server">Dashboard</a>
+                    <a href="LiveAuction.aspx" class="nav-link" id="navLive" runat="server">Live Auction</a>
+                    <a href="Players.aspx" class="nav-link" id="navPlayers" runat="server">Players</a>
+                    <a href="Teams.aspx" class="nav-link" id="navTeams" runat="server">Teams</a>
+                    <a href="Analytics.aspx" class="nav-link" id="navAnalytics" runat="server">Analytics</a>
+                    <a href="Results.aspx" class="nav-link" id="navResults" runat="server">Results</a>
+                </nav>
+
+                <div class="navbar-actions">
+                    <asp:PlaceHolder ID="phAnonymous" runat="server">
+                        <a href="Login.aspx" class="btn btn-outline btn-sm">Log In</a>
+                        <a href="Register.aspx" class="btn btn-primary btn-sm">Get Started</a>
+                    </asp:PlaceHolder>
+                    <asp:PlaceHolder ID="phAuthenticated" runat="server" Visible="false">
+                        <span class="text-sm font-semibold" style="margin-right: 8px;">
+                            <asp:Literal ID="litUsername" runat="server"></asp:Literal>
+                        </span>
+                        <asp:LinkButton ID="btnLogout" runat="server" CssClass="btn btn-secondary btn-sm" OnClick="btnLogout_Click">Logout</asp:LinkButton>
+                    </asp:PlaceHolder>
+                </div>
+            </div>
+        </header>
+
+        <main class="main-content">
+            <asp:ContentPlaceHolder ID="MainContent" runat="server">
+            </asp:ContentPlaceHolder>
+        </main>
+
+        <footer class="site-footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <div class="brand-logo" style="color: #fff; margin-bottom: 12px;">
+                            <div class="brand-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                            </div>
+                            <div class="brand-text">ELITE<span style="color: var(--color-primary-light);">AUCTIONS</span></div>
+                        </div>
+                        <p style="color: #94A3B8; font-size: 0.875rem; max-width: 320px;">
+                            The professional multi-sport auction management platform. Precision budget calculations, live real-time bidding, and squad building.
+                        </p>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Platform</h4>
+                        <div class="footer-links">
+                            <a href="Default.aspx" class="footer-link">Home</a>
+                            <a href="About.aspx" class="footer-link">About & Rules</a>
+                            <a href="CreateAuction.aspx" class="footer-link">Create Auction</a>
+                            <a href="JoinAuction.aspx" class="footer-link">Join Auction</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Auction Arena</h4>
+                        <div class="footer-links">
+                            <a href="LiveAuction.aspx" class="footer-link">Live Bidding</a>
+                            <a href="AuctionLobby.aspx" class="footer-link">Auction Lobby</a>
+                            <a href="BidValidation.aspx" class="footer-link">Bid Validation</a>
+                            <a href="AuctionOutcome.aspx" class="footer-link">Auction Outcomes</a>
+                        </div>
+                    </div>
+
+                    <div class="footer-col">
+                        <h4>Management</h4>
+                        <div class="footer-links">
+                            <a href="Dashboard.aspx" class="footer-link">Console</a>
+                            <a href="Players.aspx" class="footer-link">Player Database</a>
+                            <a href="Teams.aspx" class="footer-link">Team Rosters</a>
+                            <a href="Admin.aspx" class="footer-link">Admin Center</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div>© 2026 Elite Auctions. All rights reserved. ASP.NET Web Forms .NET Framework 4.8.1.</div>
+                    <div class="flex gap-4">
+                        <a href="About.aspx" class="footer-link">Privacy Policy</a>
+                        <a href="About.aspx" class="footer-link">Terms of Service</a>
+                        <a href="About.aspx" class="footer-link">Support</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </form>
+
+    <script src="Scripts/site.js"></script>
+    <asp:ContentPlaceHolder ID="ScriptsContent" runat="server">
+    </asp:ContentPlaceHolder>
+</body>
+</html>

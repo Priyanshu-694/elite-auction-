@@ -1,0 +1,4 @@
+{
+  "dotnet.defaultSolution": "EliteAuctions.sln",
+  "dotnet.preferCSharpExtension": true
+}

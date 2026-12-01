@@ -1,0 +1,108 @@
+/* Card Styles matching Figma wireframes */
+.card {
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+    padding: var(--space-6);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    position: relative;
+    overflow: hidden;
+}
+
+.card:hover {
+    box-shadow: var(--shadow-md);
+}
+
+.card-interactive:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--color-primary-light);
+}
+
+.card-dark {
+    background-color: var(--color-navy-deep);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    color: var(--color-white);
+}
+
+.card-dark h3, .card-dark h4 {
+    color: var(--color-white);
+}
+
+.card-charcoal {
+    background-color: var(--color-charcoal);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: var(--color-white);
+}
+
+.card-wash {
+    background-color: var(--color-primary-wash);
+    border: 1px solid var(--color-primary-tint);
+}
+
+.card-header {
+    margin-bottom: var(--space-4);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid var(--color-border);
+    padding-bottom: var(--space-3);
+}
+
+.card-dark .card-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.card-body {
+    position: relative;
+}
+
+.card-footer {
+    margin-top: var(--space-4);
+    padding-top: var(--space-3);
+    border-top: 1px solid var(--color-border);
+}
+
+.card-dark .card-footer {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Badges & Chips */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--font-xs);
+    font-weight: 600;
+    padding: 0.25rem 0.65rem;
+    border-radius: var(--radius-full);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.badge-primary {
+    background-color: var(--color-primary-tint);
+    color: var(--color-primary-dark);
+}
+
+.badge-success {
+    background-color: var(--color-success-bg);
+    color: #065f46;
+}
+
+.badge-warning {
+    background-color: var(--color-warning-bg);
+    color: #92400e;
+}
+
+.badge-danger {
+    background-color: var(--color-danger-bg);
+    color: #991b1b;
+}
+
+.badge-dark {
+    background-color: var(--color-navy-alt);
+    color: var(--color-primary-pale);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}

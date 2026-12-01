@@ -1,0 +1,180 @@
+/* Home Page Styles */
+.hero-section {
+    background-color: var(--color-navy-base);
+    color: var(--color-white);
+    padding: var(--space-12) 0;
+    position: relative;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.hero-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: var(--space-10);
+    align-items: center;
+}
+
+.hero-badge {
+    margin-bottom: var(--space-4);
+    background-color: rgba(37, 99, 235, 0.2);
+    color: var(--color-primary-pale);
+    border: 1px solid rgba(96, 165, 250, 0.3);
+}
+
+.hero-title {
+    font-size: var(--font-4xl);
+    line-height: 1.2;
+    margin-bottom: var(--space-4);
+    color: var(--color-white);
+}
+
+.text-gradient {
+    color: var(--color-primary-light);
+}
+
+.hero-subtitle {
+    font-size: var(--font-base);
+    color: var(--color-light-muted);
+    margin-bottom: var(--space-6);
+    max-width: 540px;
+    line-height: 1.6;
+}
+
+.hero-actions {
+    display: flex;
+    gap: var(--space-4);
+    margin-bottom: var(--space-8);
+    flex-wrap: wrap;
+}
+
+.hero-stats-row {
+    display: flex;
+    align-items: center;
+    gap: var(--space-6);
+    padding-top: var(--space-6);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.stat-pill {
+    display: flex;
+    flex-direction: column;
+}
+
+.stat-number {
+    font-size: var(--font-2xl);
+    font-weight: 800;
+    font-family: var(--font-family-heading);
+    color: var(--color-white);
+}
+
+.stat-label {
+    font-size: var(--font-xs);
+    color: var(--color-muted-text);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.stat-divider {
+    width: 1px;
+    height: 36px;
+    background-color: rgba(255, 255, 255, 0.15);
+}
+
+/* Hero Preview Card */
+.hero-bid-card {
+    padding: var(--space-6);
+    box-shadow: var(--shadow-md);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.player-spotlight {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin: var(--space-4) 0;
+}
+
+.player-avatar-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: var(--radius-full);
+    background: linear-gradient(135deg, var(--color-primary), #1E40AF);
+    color: var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: var(--font-lg);
+    border: 2px solid var(--color-primary-light);
+}
+
+.bid-metrics-box {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background-color: var(--color-navy-base);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+    margin-bottom: var(--space-4);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+}
+
+.metric-label {
+    font-size: var(--font-xs);
+    color: var(--color-light-muted);
+    text-transform: uppercase;
+}
+
+.metric-val {
+    font-size: var(--font-lg);
+    font-weight: 700;
+    font-family: var(--font-family-heading);
+    color: var(--color-white);
+}
+
+.bid-team-tag {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--font-sm);
+    color: var(--color-light-muted);
+    padding-bottom: var(--space-3);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Sports Cards */
+.sport-card {
+    text-align: center;
+    padding: var(--space-6);
+}
+
+.sport-icon {
+    font-size: 2.5rem;
+    margin-bottom: var(--space-3);
+}
+
+/* Workflow Cards */
+.workflow-card {
+    position: relative;
+    padding: var(--space-8) var(--space-6);
+}
+
+.workflow-step-num {
+    font-size: var(--font-3xl);
+    font-weight: 900;
+    font-family: var(--font-family-heading);
+    color: var(--color-primary-tint);
+    margin-bottom: var(--space-2);
+}
+
+@media (max-width: 900px) {
+    .hero-container {
+        grid-template-columns: 1fr;
+    }
+    .hero-title {
+        font-size: var(--font-3xl);
+    }
+}
